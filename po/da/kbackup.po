@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Martin Schlander <mschlander@opensuse.org>, 2018.
+# SPDX-FileCopyrightText: 2026 Peter N Andreasen <oz1ktx@pm.me>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-03-25 00:48+0000\n"
-"PO-Revision-Date: 2018-07-18 22:27+0100\n"
-"Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
+"PO-Revision-Date: 2026-11-28 21:13+0100\n"
+"Last-Translator: Peter N Andreasen <oz1ktx@pm.me>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 2.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -30,17 +31,17 @@ msgstr "mschlander@opensuse.org"
 #: Archiver.cxx:434
 #, kde-format
 msgid "Nothing selected for backup"
-msgstr ""
+msgstr "Intet valgt til sikkerhedskopiering"
 
 #: Archiver.cxx:440
 #, kde-format
 msgid "The target dir '%1' is not valid"
-msgstr ""
+msgstr "Målmappen '%1' er ikke gyldig"
 
 #: Archiver.cxx:447
 #, kde-format
 msgid "The target dir '%1' must be a local file system dir and no remote URL"
-msgstr ""
+msgstr "Målmappen '%1' skal være en lokal filsystemmappe og ikke en fjern-URL"
 
 #: Archiver.cxx:460
 #, kde-format
@@ -49,18 +50,21 @@ msgid ""
 "\n"
 "Shall I create it?"
 msgstr ""
+"Målmappen '%1' findes ikke.\n"
+"\n"
+"Skal jeg oprette den?"
 
 #: Archiver.cxx:462
 #, kde-format
 msgctxt "@title"
 msgid "Create Directory"
-msgstr ""
+msgstr "Opret mappe"
 
 #: Archiver.cxx:463
 #, kde-format
 msgctxt "@action:button"
 msgid "Create"
-msgstr ""
+msgstr "Opret"
 
 #: Archiver.cxx:468
 #, kde-format
@@ -68,16 +72,18 @@ msgid ""
 "Could not create the target directory '%1'.\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke oprette målmappen '%1'.\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:476
 #, kde-format
 msgid "The target dir does not exist"
-msgstr ""
+msgstr "Målmappen findes ikke"
 
 #: Archiver.cxx:549
 #, kde-format
 msgid "...reducing number of kept archives to max. %1"
-msgstr ""
+msgstr "...reducerer antallet af beholdte arkiver til maks. %1"
 
 #: Archiver.cxx:607
 #, kde-format
@@ -89,26 +95,30 @@ msgstr "...sletter %1"
 msgid ""
 "fetching directory listing of target failed. Can not reduce kept archives."
 msgstr ""
+"hentning af mappevisning for målet mislykkedes. Kan ikke reducere beholdte "
+"arkiver."
 
 #: Archiver.cxx:654
 #, kde-format
 msgid "Could not write backup timestamps into profile %1: %2"
 msgstr ""
+"Kunne ikke skrive tidsstempler for sikkerhedskopiering til profilen %1: %2"
 
 #: Archiver.cxx:658
 #, kde-format
 msgid "-- Filtered Files: %1"
-msgstr ""
+msgstr "-- Filtrerede filer: %1"
 
 #: Archiver.cxx:661
 #, kde-format
 msgid "!! Backup finished <b>but files were skipped</b> !!"
 msgstr ""
+"!! Sikkerhedskopiering fuldført, <b>men filer blev sprunget over</b> !!"
 
 #: Archiver.cxx:663
 #, kde-format
 msgid "-- Backup successfully finished --"
-msgstr ""
+msgstr "-- Sikkerhedskopiering fuldført med succes --"
 
 #: Archiver.cxx:669
 #, kde-format
@@ -116,6 +126,8 @@ msgid ""
 "The backup has finished but files were skipped.\n"
 "What do you want to do now?"
 msgstr ""
+"Sikkerhedskopieringen er fuldført, men filer blev sprunget over.\n"
+"Hvad vil du gøre nu?"
 
 #: Archiver.cxx:671
 #, kde-format
@@ -123,36 +135,38 @@ msgid ""
 "The backup has finished successfully.\n"
 "What do you want to do now?"
 msgstr ""
+"Sikkerhedskopieringen er fuldført med succes.\n"
+"Hvad vil du gøre nu?"
 
 #: Archiver.cxx:689
 #, kde-format
 msgid "Totals: Files: %1, Size: %2, Duration: %3"
-msgstr ""
+msgstr "Totaler: Filer: %1, Størrelse: %2, Varighed: %3"
 
 #: Archiver.cxx:700
 #, kde-format
 msgid "...Backup aborted!"
-msgstr ""
+msgstr "...Sikkerhedskopiering afbrudt!"
 
 #: Archiver.cxx:727
 #, kde-format
 msgid "Backup cancelled"
-msgstr ""
+msgstr "Sikkerhedskopiering annulleret"
 
 #: Archiver.cxx:747
 #, kde-format
 msgid "...finished slice %1"
-msgstr ""
+msgstr "...fuldførte del %1"
 
 #: Archiver.cxx:762
 #, kde-format
 msgid "...uploading archive %1 to %2"
-msgstr ""
+msgstr "...uploader arkiv %1 til %2"
 
 #: Archiver.cxx:780
 #, kde-format
 msgid "How shall we proceed with the upload?"
-msgstr ""
+msgstr "Hvordan skal vi fortsætte med uploaden?"
 
 #: Archiver.cxx:780
 #, kde-format
@@ -172,17 +186,17 @@ msgstr "Ændr mål"
 #: Archiver.cxx:872
 #, kde-format
 msgid "The script '%1' could not be started."
-msgstr ""
+msgstr "Scriptet '%1' kunne ikke startes."
 
 #: Archiver.cxx:911
 #, kde-format
 msgid "The medium is full. Please insert medium Nr. %1"
-msgstr ""
+msgstr "Mediet er fuldt. Indsæt venligst medie nr. %1"
 
 #: Archiver.cxx:955
 #, kde-format
 msgid "The file '%1' can not be opened for writing."
-msgstr ""
+msgstr "Filen '%1' kan ikke åbnes til skrivning."
 
 #: Archiver.cxx:959
 #, kde-format
@@ -191,17 +205,18 @@ msgid ""
 "\n"
 "Do you want to retry?"
 msgstr ""
+"Filen '%1' kan ikke åbnes til skrivning.\n"
+"\n"
+"Vil du prøve igen?"
 
 #: Archiver.cxx:960
-#, fuzzy, kde-format
-#| msgid "Open failed"
+#, kde-format
 msgctxt "@title"
 msgid "Open File"
-msgstr "Åbning mislykkedes"
+msgstr "Åbn fil"
 
 #: Archiver.cxx:961
-#, fuzzy, kde-format
-#| msgid "Retry"
+#, kde-format
 msgctxt "@action:button"
 msgid "Retry"
 msgstr "Prøv igen"
@@ -209,7 +224,7 @@ msgstr "Prøv igen"
 #: Archiver.cxx:981
 #, kde-format
 msgid "Could not write to archive. Maybe the medium is full."
-msgstr ""
+msgstr "Kunne ikke skrive til arkivet. Måske er mediet fuldt."
 
 #: Archiver.cxx:985
 #, kde-format
@@ -217,11 +232,13 @@ msgid ""
 "Could not write to archive.\n"
 "The operating system reports: %1"
 msgstr ""
+"Kunne ikke skrive til arkivet.\n"
+"Operativsystemet rapporterer: %1"
 
 #: Archiver.cxx:1004
 #, kde-format
 msgid "...skipping filtered directory %1"
-msgstr ""
+msgstr "...springer filtreret mappe %1 over"
 
 #: Archiver.cxx:1015
 #, kde-format
@@ -229,11 +246,13 @@ msgid ""
 "Could not get information of directory: %1\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke hente information om mappen: %1\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:1025
 #, kde-format
 msgid "Directory '%1' is not readable. Skipping."
-msgstr ""
+msgstr "Mappen '%1' kan ikke læses. Springer over."
 
 #: Archiver.cxx:1125
 #, kde-format
@@ -241,11 +260,13 @@ msgid ""
 "Could not get information of file: %1\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke hente information om filen: %1\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:1136
 #, kde-format
 msgid "Can not archive file type 'socket': %1\n"
-msgstr ""
+msgstr "Kan ikke arkivere filtypen 'socket': %1\n"
 
 #: Archiver.cxx:1220 Archiver.cxx:1299
 #, kde-format
@@ -253,6 +274,8 @@ msgid ""
 "Could not read from file '%1'\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke læse fra filen '%1'\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:1268
 #, kde-format
@@ -262,7 +285,7 @@ msgstr "Kunne ikke åbne filen \"%1\" til læsning."
 #: Archiver.cxx:1335
 #, kde-format
 msgid "...archiving file %1"
-msgstr ""
+msgstr "...arkiverer filen %1"
 
 #: Archiver.cxx:1368
 #, kde-format
@@ -270,6 +293,8 @@ msgid ""
 "Could not read file: %1\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke læse filen: %1\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:1382
 #, kde-format
@@ -277,6 +302,8 @@ msgid ""
 "Could not create temporary file for compressing: %1\n"
 "The operating system reports: %2"
 msgstr ""
+"Kunne ikke oprette midlertidig fil til komprimering: %1\n"
+"Operativsystemet rapporterer: %2"
 
 #: Archiver.cxx:1412
 #, kde-format
@@ -284,11 +311,13 @@ msgid ""
 "Could not write to temporary file. Use the TMPDIR env-var to change the "
 "temporary directory used"
 msgstr ""
+"Kunne ikke skrive til midlertidig fil. Brug miljøvariablen TMPDIR til at "
+"ændre den anvendte midlertidige mappe"
 
 #: Archiver.cxx:1435
 #, kde-format
 msgid "...compressing file %1"
-msgstr ""
+msgstr "...komprimerer filen %1"
 
 #: Archiver.cxx:1480
 #, kde-format
@@ -316,7 +345,7 @@ msgstr "KBackup"
 #: main.cxx:48
 #, kde-format
 msgid "An easy to use backup program"
-msgstr ""
+msgstr "Et letanvendeligt program til at sikkerhedskopiere"
 
 #: main.cxx:49
 #, kde-format
@@ -336,18 +365,20 @@ msgstr "Udvikler"
 #: main.cxx:61
 #, kde-format
 msgid "Start with given profile."
-msgstr ""
+msgstr "Start med den angivne profil."
 
 #: main.cxx:63
 #, kde-format
 msgid "Script to run after finishing one archive slice."
-msgstr ""
+msgstr "Script der skal køres efter afslutning af en arkivdel."
 
 #: main.cxx:65
 #, kde-format
 msgid ""
 "Automatically run the backup with the given profile and terminate when done."
 msgstr ""
+"Kør automatisk sikkerhedskopiering med den angivne profil og afslut når den "
+"er færdig."
 
 #: main.cxx:68
 #, kde-format
@@ -355,12 +386,16 @@ msgid ""
 "Automatically run the backup with the given profile in the background "
 "(without showing a window) and terminate when done."
 msgstr ""
+"Kør automatisk sikkerhedskopiering med den angivne profil i baggrunden (uden "
+"at vise et vindue) og afslut når den er færdig."
 
 #: main.cxx:73
 #, kde-format
 msgid ""
 "In autobg mode be verbose and print every single filename during backup."
 msgstr ""
+"I autobg-tilstand, vær uddybende og udskriv hvert enkelt filnavn under "
+"kørsel."
 
 #: main.cxx:76
 #, kde-format
@@ -368,21 +403,23 @@ msgid ""
 "In auto/autobg mode force the backup to be a full backup instead of acting "
 "on the profile settings."
 msgstr ""
+"I auto/autobg-tilstand, gennemtving at sikkerhedskopien er en fuld backup i "
+"stedet for at bruge profilindstillingerne."
 
 #: main.cxx:149 MainWindow.cxx:211
 #, kde-format
 msgid "Could not open profile '%1' for reading: %2"
-msgstr ""
+msgstr "Kunne ikke åbne profilen '%1' til læsning: %2"
 
 #: MainWidget.cxx:68
 #, kde-format
 msgid "Incremental Backup"
-msgstr ""
+msgstr "Inkrementel sikkerhedskopiering"
 
 #: MainWidget.cxx:70
 #, kde-format
 msgid "Full Backup"
-msgstr "Fuld backup"
+msgstr "Fuld sikkerhedskopi"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, numBackups)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, maxSliceSize)
@@ -396,19 +433,19 @@ msgstr "ubegrænset"
 #: MainWidgetBase.ui:41 MainWindow.cxx:114
 #, kde-format
 msgid "Start Backup"
-msgstr "Start backup"
+msgstr "Start sikkerhedskopiering"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
 #: MainWidgetBase.ui:69 MainWindow.cxx:117
 #, kde-format
 msgid "Cancel Backup"
-msgstr "Annullér backup"
+msgstr "Annullér sikkerhedskopiering"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: MainWidgetBase.ui:92
 #, kde-format
 msgid "Next Backup:"
-msgstr "Næste backup"
+msgstr "Næste sikkerhedskopi"
 
 #. i18n: ectx: property (text), widget (QLabel, backupType)
 #: MainWidgetBase.ui:99
@@ -420,7 +457,7 @@ msgstr "TekstEtiket"
 #: MainWidgetBase.ui:106
 #, kde-format
 msgid "Force Full Backup"
-msgstr ""
+msgstr "Gennemtving fuld sikkerhedskopiering"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
 #: MainWidgetBase.ui:121
@@ -438,7 +475,7 @@ msgstr "Mappe:"
 #: MainWidgetBase.ui:143
 #, kde-format
 msgid "Medium:"
-msgstr "Mellem:"
+msgstr "Medie:"
 
 #. i18n: ectx: property (text), widget (QLabel, sliceNum)
 #: MainWidgetBase.ui:165
@@ -551,17 +588,17 @@ msgstr "Vis skjulte filer"
 #: MainWindow.cxx:147
 #, kde-format
 msgid "There is a backup in progress. Do you want to abort it?"
-msgstr ""
+msgstr "Der er en sikkerhedskopiering i gang. Vil du afbryde den?"
 
 #: MainWindow.cxx:147
 #, kde-format
 msgid "Backup in Progress"
-msgstr ""
+msgstr "Sikkerhedskopiering i gang"
 
 #: MainWindow.cxx:147
 #, kde-format
 msgid "Abort"
-msgstr ""
+msgstr "Afbryd"
 
 #: MainWindow.cxx:189 MainWindow.cxx:235 MainWindow.cxx:252
 #, kde-format
@@ -571,7 +608,7 @@ msgstr "Vælg profil"
 #: MainWindow.cxx:190 MainWindow.cxx:236 MainWindow.cxx:253
 #, kde-format
 msgid "KBackup Profile (*.kbp)"
-msgstr ""
+msgstr "KBackup-profil (*.kbp)"
 
 #: MainWindow.cxx:214 MainWindow.cxx:286
 #, kde-format
@@ -584,6 +621,8 @@ msgid ""
 "The profile '%1' does already exist.\n"
 "Do you want to overwrite it?"
 msgstr ""
+"Profilen '%1' findes allerede.\n"
+"Vil du overskrive den?"
 
 #: MainWindow.cxx:266
 #, kde-format
@@ -593,7 +632,7 @@ msgstr "Profilen findes allerede"
 #: MainWindow.cxx:283
 #, kde-format
 msgid "Could not open profile '%1' for writing: %2"
-msgstr ""
+msgstr "Kunne ikke åbne profilen '%1' til skrivning: %2"
 
 #: MainWindow.cxx:359
 #, kde-format
@@ -601,6 +640,8 @@ msgid ""
 "Files: %1 Size: %2 MB\n"
 "%3"
 msgstr ""
+"Filer: %1 Størrelse: %2 MB\n"
+"%3"
 
 #: Selector.cxx:252
 #, kde-format
@@ -645,7 +686,7 @@ msgstr "Slet"
 #: Selector.cxx:623
 #, kde-format
 msgid "Could not delete directory '%1'."
-msgstr ""
+msgstr "Kunne ikke slette mappen '%1'."
 
 #: Selector.cxx:632
 #, kde-format
@@ -653,6 +694,8 @@ msgid ""
 "Could not delete file '%1'.\n"
 "Reason: %2"
 msgstr ""
+"Kunne ikke slette filen '%1'.\n"
+"Årsag: %2"
 
 #: Selector.cxx:700
 #, kde-format
@@ -712,25 +755,26 @@ msgid ""
 "Uncheck if you want to avoid a confirmation dialog to change the medium when "
 "a slice was finished"
 msgstr ""
+"Fjern afkrydsningen, hvis du ønsker at undgå en bekræftelse om at skifte "
+"medium, når et afsnit er afsluttet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mediaNeedsChange)
 #: SettingsDialog.ui:41
 #, kde-format
 msgid "Target needs media change"
-msgstr ""
+msgstr "Der skal skiftes medie på målet"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: SettingsDialog.ui:48
 #, kde-format
 msgid "Exclude Paths Filter:"
-msgstr ""
+msgstr "Filter for ekskluderede stier:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: SettingsDialog.ui:57
-#, fuzzy, kde-format
-#| msgid "Number of backups to keep"
+#, kde-format
 msgid "Number of full backups to keep"
-msgstr "Antal backups der skal beholdes"
+msgstr "Antal sikkerhedskopier, der skal beholdes"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, numBackups)
 #: SettingsDialog.ui:64
@@ -739,18 +783,21 @@ msgid ""
 "How many full backups shall be kept in the target directory before older "
 "ones will be deleted"
 msgstr ""
+"Hvor mange fulde sikkerhedskopier, der skal beholdes på destinationen, før "
+"de ældste bliver slettet"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: SettingsDialog.ui:77
 #, kde-format
 msgid "Full Backup Interval"
-msgstr ""
+msgstr "Interval for fuld sikkerhedskopi"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, fullBackupInterval)
 #: SettingsDialog.ui:84
 #, kde-format
 msgid "How often shall a full backup, instead of an incremental one, be done"
 msgstr ""
+"Hvor ofte skal en fuld sikkerhedskopi, i stedet for en inkrementel, foretages"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, fullBackupInterval)
 #: SettingsDialog.ui:87
@@ -768,7 +815,7 @@ msgstr " dage"
 #: SettingsDialog.ui:105
 #, kde-format
 msgid "Archive Prefix:"
-msgstr ""
+msgstr "Prefix for arkivet:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, filter)
 #: SettingsDialog.ui:115
@@ -777,12 +824,14 @@ msgid ""
 "Defines wildcards for filenames which will be ignored for backup, separated "
 "by a space. E.g.: \"*.ogg *.wav\""
 msgstr ""
+"Definerer mønstre for filnavne, der vil blive ignoreret for "
+"sikkerhedskopiering, adskilt af mellemrum. F.eks.: \"*.ogg *.wav\""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: SettingsDialog.ui:122
 #, kde-format
 msgid "Maximum Archive Size:"
-msgstr ""
+msgstr "Maksimal arkivstørrelse:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, maxSliceSize)
 #: SettingsDialog.ui:139
@@ -794,7 +843,7 @@ msgstr " MB"
 #: SettingsDialog.ui:157
 #, kde-format
 msgid "Exclude Filename Filter:"
-msgstr ""
+msgstr "Mønster for ekskluderede filnavne:"
 
 #. i18n: ectx: property (toolTip), widget (QPlainTextEdit, dirFilter)
 #: SettingsDialog.ui:164
@@ -804,18 +853,21 @@ msgid ""
 "used to filter complete directories,<br/>e.g. /home/*/.mozilla/*/Cache</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Definerer en liste af mønstre for absolutte stier, som "
+"bruges til at filtrere hele mapper,<br/>f.eks. /home/*/.mozilla/*/Cache</p></"
+"body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, compressFiles)
 #: SettingsDialog.ui:171
 #, kde-format
 msgid "Uncheck if you want to avoid compressing files at all"
-msgstr ""
+msgstr "Fjern afkrydsning, hvis du slet ikke ønsker komprimering af filer"
 
 #. i18n: ectx: property (text), widget (QCheckBox, compressFiles)
 #: SettingsDialog.ui:174
 #, kde-format
 msgid "Compress Files"
-msgstr ""
+msgstr "Komprimer filer"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, prefix)
 #: SettingsDialog.ui:181
