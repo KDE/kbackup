@@ -57,6 +57,7 @@
   <summary xml:lang="ca">Crea còpies de seguretat com a fitxers .tar en una carpeta local o URL remot</summary>
   <summary xml:lang="ca-valencia">Crea còpies de seguretat com a fitxers .tar en una carpeta local o URL remot</summary>
   <summary xml:lang="cs">Vytvářejte zálohy ve formátu .tar do místní složky nebo na vzdálenou URL adresu</summary>
+  <summary xml:lang="da">Opret sikkerhedskopier som .tar filer til en lokal mappe eller en URL</summary>
   <summary xml:lang="de">Erstellt Sicherungen als „.tar“-Dateien in einem lokalen Ordner oder einer entfernten URL</summary>
   <summary xml:lang="el">Δημιουργία εφεδρικών αντιγράφων ως αρχεία .tar σε τοπικό φάκελο ή σε απομακρυσμένο URL</summary>
   <summary xml:lang="en-GB">Create backups as .tar files to a local folder or remote URL</summary>
@@ -101,6 +102,7 @@
     <p xml:lang="ca">El KBackup és una aplicació que permet fer còpies de seguretat de les dades d'una manera senzilla i fàcil d'emprar</p>
     <p xml:lang="ca-valencia">KBackup és una aplicació que permet fer còpies de seguretat de les dades d'una manera senzilla i fàcil d'emprar</p>
     <p xml:lang="cs">KBackup je aplikace, která vám umožňuje zálohovat data jednoduchým a uživatelsky přívětivým způsobem</p>
+    <p xml:lang="da">KBackup er et program, som du kan bruge til at lave en sikkerhedskopi af dine data på en simpel og brugervenlig måde.</p>
     <p xml:lang="de">KBackup ist ein Programm welches Datensicherung in einer benutzerfreundlichen Weise ermöglicht</p>
     <p xml:lang="el">Το KBackup είναι μια εφαρμογή που σας επιτρέπει να δημιουργήσετε εφεδρικά αντίγραφα με έναν απλό και φιλικό στη χρήση τρόπο</p>
     <p xml:lang="en-GB">KBackup is an application which lets you back up your data in a simple, user friendly way</p>
@@ -143,6 +145,7 @@
     <p xml:lang="ca">Característiques:</p>
     <p xml:lang="ca-valencia">Característiques:</p>
     <p xml:lang="cs">Vlastnosti:</p>
+    <p xml:lang="da">Kendetegn:</p>
     <p xml:lang="de">Funktionen:</p>
     <p xml:lang="el">Χαρακτηριστικά:</p>
     <p xml:lang="en-GB">Features:</p>
@@ -187,6 +190,7 @@
       <li xml:lang="ca">Usa fitxers de perfils amb definicions per a les carpetes i fitxers a incloure o excloure de la còpia de seguretat</li>
       <li xml:lang="ca-valencia">Utilitza fitxers de perfil amb definicions per a les carpetes i fitxers que s'inclouran o exclouran de la còpia de seguretat</li>
       <li xml:lang="cs">Použití profilových souborů s definicemi složek a souborů, které mají být do zálohy zahrnuty nebo z ní vyloučeny</li>
+      <li xml:lang="da">Brug filer med profiler med definitioner for mapper og filer der skal inkluderes eller ekskluderes fra sikkerhedskopien</li>
       <li xml:lang="de">Verwendet Profildateien mit Definition der Dateien und Ordner, die in der Sicherung ein- oder ausgeschlossen werden</li>
       <li xml:lang="el">Χρήση αρχείων προφίλ με ορισμούς για φακέλους και αρχεία που θα αποκλείονται από το εφεδρικό αντίγραφο</li>
       <li xml:lang="en-GB">Using profile files with definitions for Folders and files to be included or excluded from the backup</li>
@@ -228,6 +232,7 @@
       <li xml:lang="ca">La destinació de la còpia de seguretat pot ser un dispositiu muntat localment, com una unitat ZIP, una memòria USB, etc. o qualsevol URL remot</li>
       <li xml:lang="ca-valencia">La destinació de la còpia de seguretat pot ser un dispositiu muntat localment, com una unitat ZIP, una memòria USB, etc. o qualsevol URL remot</li>
       <li xml:lang="cs">Cílem zálohy může být buď lokálně připojené zařízení, jako je například ZIP mechanika, USB flash disk atd., nebo jakákoli vzdálená URL adresa</li>
+      <li xml:lang="da">Sikkerhedskopien kan enten sendes til en lokal enhed som et ZIP-drev, USB-nøgle o.s.v. eller til en URL på nettet.</li>
       <li xml:lang="de">Die Sicherung kann auf ein lokal eingehängtes Gerät wie ein ZIP-Laufwerk, einen USB-Stick oder auf eine Adresse (URL) auf einem Fremdrechner gespeichert werden.</li>
       <li xml:lang="el">Ο προορισμός του εφεδρικού αντιγράφου μπορεί να είναι μια τοπικά προσαρτημένη συσκευή όπως μια ZIP ή USB συσκευή, κλπ. ή ένα απομακρυσμένο URL</li>
       <li xml:lang="en-GB">The backup target can be either a locally mounted device like a ZIP drive, USB stick, etc. or any remote URL</li>
@@ -269,6 +274,7 @@
       <li xml:lang="ca">Executa còpies de seguretat automatitzades sense usar cap interfície gràfica d'usuari</li>
       <li xml:lang="ca-valencia">Executa còpies de seguretat automatitzades sense utilitzar cap interfície gràfica d'usuari</li>
       <li xml:lang="cs">Spouštění automatických záloh bez použití grafického uživatelského rozhraní</li>
+      <li xml:lang="da">Lav automatiske sikkerhedskopier uden at bruge en grafisk brugergrænseflade</li>
       <li xml:lang="de">Ausführung automatischer ohne eine grafische Benutzeroberfläche</li>
       <li xml:lang="el">Εκτέλεση αυτοματοποιημένων εργασιών δημιουργίας εφεδρικών αντιγράφων χωρίς τη χρήση γραφικού περιβάλλοντος</li>
       <li xml:lang="en-GB">Running automated backups without using a graphical user interface</li>
