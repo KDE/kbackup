@@ -63,7 +63,7 @@
 
 <abstract>
 <para
->O &kbackup;  é um aplicativo que permite fazer cópias de segurança dos seus dados de forma simples e amigável. </para>
+>O &kbackup; é um aplicativo que permite fazer backup dos seus dados de forma simples e amigável. </para>
 </abstract>
 
 <keywordset>
@@ -74,7 +74,7 @@
 <keyword
 >KBackup</keyword>
 <keyword
->cópia de segurança</keyword>
+>backup</keyword>
 <keyword
 >armazenamento</keyword>
 <keyword
