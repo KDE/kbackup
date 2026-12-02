@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kbackup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-03-25 00:48+0000\n"
-"PO-Revision-Date: 2026-11-25 07:26-0300\n"
+"PO-Revision-Date: 2026-12-01 13:11-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -587,7 +587,7 @@ msgstr "Acoplar na área de notificação"
 #: MainWindow.cxx:81
 #, kde-format
 msgid "Show Hidden Files"
-msgstr "Exibir arquivos ocultos"
+msgstr "Mostrar arquivos ocultos"
 
 #: MainWindow.cxx:147
 #, kde-format
@@ -750,7 +750,7 @@ msgstr "personalizado"
 #: SettingsDialog.ui:16
 #, kde-format
 msgid "Profile Settings"
-msgstr "Configurações de perfil"
+msgstr "Configurações do perfil"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mediaNeedsChange)
 #: SettingsDialog.ui:38
