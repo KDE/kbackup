@@ -649,7 +649,7 @@ esac
 > </listitem>
 <listitem
 ><para
->hedef dizinin bağlanma noktası, eğer yerel bir dizinse aksi takdirde boş bir dizi</para
+>hedef dizinin bağlanma noktası, eğer yerel bir dizinse aksi takdirde boş bir dizge</para
 > </listitem>
 </itemizedlist>
 
