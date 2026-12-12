@@ -96,9 +96,9 @@
 >Introdução</title>
 
 <para
->&kbackup; é um programa que permite fazer backup de qualquer pasta ou arquivo, utilizando uma árvore de diretórios fácil de usar para selecionar o que deseja fazer backup. Ele permite salvar suas configurações em arquivos de <quote
+>O &kbackup; é um programa que permite fazer backup de qualquer pasta ou arquivo, utilizando uma árvore de diretórios fácil de usar para selecionar o que deseja fazer backup. Ele permite salvar suas configurações em arquivos de <quote
 >perfil</quote
->, onde um perfil é um arquivo de texto simples contendo definições para pastas e arquivos a serem incluídos ou excluídos do processo de backup. Além disso, permite definir onde o backup será salvo. O destino pode ser uma pasta local (&eg; um dispositivo montado localmente como um drive ZIP, pen drive, &etc;), mas também pode ser qualquer &URL;  remota (&eg;  smb://remoto/algo_caminho) para fazer backup de seus dados para um servidor central, &etc; </para>
+>, onde um perfil é um arquivo de texto simples contendo definições para pastas e arquivos a serem incluídos ou excluídos do processo de backup. Além disso, permite definir onde o backup será salvo. O destino pode ser uma pasta local (&eg; um dispositivo montado localmente como um drive ZIP, pen drive, &etc;), mas também pode ser qualquer &URL;  remota (&eg;  smb://remoto/algum_caminho) para fazer backup de seus dados para um servidor central, &etc; </para>
 
 <para
 >O programa também pode executar um backup automatizado sem o uso de interface gráfica. Pode-se simplesmente criar um perfil e usar suas configurações para informar ao &kbackup; o que fazer quando executar em modo não-interativo, &eg; inicializando a partir de uma tarefa do cron. </para>
@@ -107,12 +107,12 @@
 >O programa foi desenvolvido para ser muito simples em seu uso, para que possa ser usado por usuários que não são especialistas em computação. </para>
 
 <para
->O formato de armazenamento é o conhecido formato TAR, pelo qual os dados ainda podem ser armazenado em formato compactado (xz, bzip2 ou gzip). </para>
+>O formato de armazenamento é o conhecido TAR, sendo que os dados ainda podem ser armazenado em formato compactado (xz, bzip2 ou gzip). </para>
 
 <para
->A implementação atual apresenta apenas a etapa de backup. Para restaurar os dados de volta ao seu sistema, atualmente você precisa usar, &eg;, &dolphin; para abrir os arquivos de backup TAR e arrastar/soltar os arquivos de volta ao seu sistema de arquivos. Isso também é uma vantagem do uso do formato de arquivo TAR bem conhecido e bem suportado. </para>
+>A implementação atual apresenta apenas a etapa de backup. Para restaurar os dados de volta ao seu sistema, você atualmente precisa usar, &eg;, o &dolphin; para abrir os arquivos de backup em TAR e arrastar/soltar os arquivos de volta ao seu sistema de arquivos. Isso também é uma vantagem do uso do formato de arquivo TAR bem conhecido e bem suportado. </para>
 <para
->Se os arquivos estiverem compactados, você poderá descompactar todos os arquivos da atual pasta recursivamente com o seguinte comando: </para>
+>Se os arquivos estiverem compactados com o bzip2, você poderá descompactar todos os arquivos da pasta atual recursivamente com o seguinte comando: </para>
 <para>
 <programlisting
 >find . -name \*bz2 -print0 | xargs -0 bunzip2</programlisting>
@@ -132,7 +132,7 @@
 >Se você selecionar uma pasta, o &kbackup; armazenará automaticamente todos os arquivos e subpastas dentro dela. Se você quiser excluir partes de uma pasta selecionada, basta desmarcar os arquivos/pastas dentro da pasta ainda selecionada. </para>
 
 <para
->Em geral, isso significa: uma pasta selecionada armazenará tudo o que estiver dentro dela e abaixo dela, exceto as partes desmarcadas. Isso também significa que, sempre que você reutilizar um perfil (veja abaixo) posteriormente e novos arquivos forem adicionados a uma pasta já selecionada para backup, todos os novos arquivos também serão armazenados. </para>
+>Em geral, isso significa que uma pasta selecionada armazenará tudo o que estiver dentro dela e abaixo dela, exceto as partes desmarcadas. Isso também significa que, sempre que você posteriormente reutilizar um perfil (veja abaixo) e novos arquivos tiverem sido adicionados a uma pasta já selecionada para backup, todos os novos arquivos também serão armazenados. </para>
 
 <para>
 
@@ -173,7 +173,7 @@
 >. </para>
 
 <para
->O &kbackup; salva em um perfil as seleções para todas as pastas/arquivos incluídos, pastas/arquivos excluídos, a pasta/&URL; de destino, o prefixo de arquivo definido, o tamanho máximo de arquivo de fatia definido, &etc; </para>
+>O &kbackup; salva em um perfil as seleções para todas as pastas/arquivos incluídos, pastas/arquivos excluídos, a pasta/&URL; de destino, o prefixo de arquivo definido, o tamanho máximo de arquivo definido, &etc; </para>
 
 <para
 >Se você quiser facilitar o uso do backup diário do mesmo conjunto de arquivos, basta armazenar suas configurações em um perfil do &kbackup; (um arquivo <filename class="extension"
@@ -181,7 +181,7 @@
 >) e passar esse arquivo na linha de comando. </para>
 
 <para
->&eg;: </para>
+>Por exemplo: </para>
 
 <para>
 <programlisting
@@ -227,13 +227,13 @@
 >, existem outras restrições que limitam o tamanho de uma fatia: <itemizedlist>
 <listitem
 ><para
->limitado pela pasta de destino (quando armazenado diretamente em uma pasta local)</para
+>limitação pela pasta de destino (quando armazenado diretamente em uma pasta local)</para
 ></listitem>
 <listitem
 ><para
->limitado pela pasta <filename class="directory"
+>limitação pela pasta <filename class="directory"
 >/tmp</filename
-> quando criamos um arquivo temporário para posterior upload para um &URL; remoto</para
+> quando criamos um arquivo temporário para posterior upload para uma &URL; remota</para
 ></listitem>
 </itemizedlist>
 </para>
@@ -303,7 +303,7 @@
 <para
 >Quando você seleciona criar o backup em algum sistema de arquivos local (&eg; seu disco extra, unidade ZIP, &etc;) - o que significa que você não inseriu uma &URL; de destino remota - o &kbackup; pode dividir todo o backup em várias fatias compactadas devido a limitações de capacidade da mídia. </para>
 <para
->&eg;: </para>
+>Por exemplo: </para>
 <para
 >backup_2006.08.26-13.04.44_1.tar </para>
 <para
@@ -344,7 +344,7 @@
 >bg</quote
 > significa <quote
 >background</quote
-> - tudo é feito em segundo plano. Assim, esta é a opção correta a ser usada quando você faz seus backups, &eg; iniciados por uma tarefa do cron. </para>
+> - tudo é feito em segundo plano. Assim, esta é a opção correta a ser usada quando você faz seus backups, &eg;, iniciados por uma tarefa do cron. </para>
 <para
 >Ao usar a opção <option
 >--autobg</option
@@ -474,7 +474,7 @@
 >Nas configurações, você pode definir se os arquivos de fatias começam com o nome padrão <quote
 >backup</quote
 > ou com um nome alternativo. Você também pode limitar o tamanho da fatia de arquivo. Consulte o capítulo <link linkend="archive-slices"
->Fatias de arquivo</link
+>Fatias do arquivamento</link
 >. Essas configurações também são armazenadas no perfil. </para
 ></listitem>
 </varlistentry>
@@ -518,7 +518,7 @@
 ><guimenu
 >Configurações</guimenu
 > <guimenuitem
->Ícone na área de notificação</guimenuitem
+>Acoplar na área de notificação</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -537,7 +537,7 @@
 ><guimenu
 >Configurações</guimenu
 > <guimenuitem
->Ativar todas as mensagens</guimenuitem
+>Habilitar todas as mensagens</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -575,9 +575,9 @@
 <title
 >Menu Ajuda</title>
 <para
->O &kbackup; possui o item de menu comum do &kde; <guimenu
+>O &kbackup; possui o item de menu comum de <guimenu
 >Ajuda</guimenu
->, para mais informações, leia a seção sobre o <ulink url="help:/fundamentals/menus.html#menus-help"
+> do &kde;. Para mais informações, leia a seção sobre o <ulink url="help:/fundamentals/menus.html#menus-help"
 >Menu de Ajuda</ulink
 > dos Fundamentos do &kde;. </para>
 </sect2>
@@ -590,7 +590,7 @@
 >Guia do desenvolvedor do &kbackup;</title>
 
 <para
->O &kbackup; pode ser estendido usando um script shell (ou qualquer outro executável) que será iniciado em três pontos diferentes durante o processo de backup. A ideia por trás disso é permitir montar, desmontar e ejetar mídias de uma maneira específica do sistema, ou fazer outras coisas com os arquivos compactados gerados. </para>
+>O &kbackup; pode ser estendido usando um script shell (ou qualquer outro executável) que será iniciado em três pontos diferentes durante o processo de backup. A ideia por trás disso é permitir montar, desmontar e ejetar mídias de uma maneira específica no sistema, ou fazer outras coisas com os arquivos compactados gerados. </para>
 
 <para
 >O script a ser executado deve ser fornecido com a opção de linha de comando <option
@@ -602,7 +602,7 @@
 
 <example
 ><title
->sliceScript.sh</title>
+>scriptDividir.sh</title>
 <programlisting
 >#!/bin/sh
 
@@ -665,7 +665,7 @@ esac
 ><para
 >slice_init</para>
 <para
->chamada antes da criação de uma nova fatia de arquivo no disco</para>
+>chamado antes da criação de uma nova fatia de arquivo no disco</para>
  </listitem>
 
 <listitem
@@ -674,7 +674,7 @@ esac
 <para
 >chamado após a criação de uma fatia do arquivo, mas antes de ela ser colocada na pasta de destino</para>
 <para
->Isso pode ser usado se você quiser copiar a parte do arquivo para algum local adicional, &eg; o arquivo é enviado para o servidor principal (via &URL; de destino), mas você também deseja manter o último backup no disco local. </para>
+>Isso pode ser usado se você quiser copiar a parte do arquivo para algum local adicional, &eg;, o arquivo é enviado para o servidor principal (via &URL; de destino), mas você também deseja manter o último backup no disco local. </para>
 </listitem>
 
 <listitem
