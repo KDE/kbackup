@@ -210,7 +210,7 @@
       <li xml:lang="ka">პროფილის ფაილებით, რომლებიც შეიცავენ საქაღალდეების და ფაილების სია, რომელიც მარქაფიდან ამოღებული ან მასში ჩამატებული უნდა იყოს</li>
       <li xml:lang="ko">백업에 포함하거나 제외할 폴더나 파일을 정의하는 프로필</li>
       <li xml:lang="lt">Profilio failų naudojimas, kuriuose apibrėžta, kurie aplankai ir failai turi būti įtraukti ar išbraukti iš atsarginės kopijos</li>
-      <li xml:lang="lv">Profila datņu izveidošana ar iepriekš iestatītām definīcijām dublējumā iekļaujamajām un izlaižamajām mapēm un datnēm.</li>
+      <li xml:lang="lv">Profila datņu izmantošana ar definīcijām dublējumā iekļaujamajām un izlaižamajām mapēm un datnēm</li>
       <li xml:lang="nl">Met profielbestanden met definities voor mee te nemen mappen en bestanden of uitgesloten van de reservekopie</li>
       <li xml:lang="nn">Profilar som definerer kva mapper og filer som skal takast med eller utelatast frå reservekopieringa</li>
       <li xml:lang="pl">Używanie plików profili z podanymi katalogami i plikami do wykonania lub wykluczenia z kopii zapasowej</li>
@@ -252,7 +252,7 @@
       <li xml:lang="ka">მარქაფს მოწყობილობა შეიძლება ლოკალურად მიმაგრებული მოწყობილობა, ისეთები, როგორიცაა ZIP დისკი, USB დისკი და ა.შ., ან ნებისმიერი დაშორებული ბმული იყოს</li>
       <li xml:lang="ko">ZIP 드라이브, USB 메모리 등 로컬에 연결된 장치나 임의의 원격 URL로 백업</li>
       <li xml:lang="lt">Atsarginės kopijos paskirties vieta gali būti vietiniu lygmeniu prijungtas įrenginys, pvz., ZIP diskas, USB atmintukas ir t.t., arba bet koks nuotolinis URL adresas</li>
-      <li xml:lang="lv">Dublējuma mērķis var būt lokāli pievienota ierīce, piemēram, tilpdzinis, USB zibatmiņa vai attālināta URL adrese</li>
+      <li xml:lang="lv">Dublējuma mērķis var būt lokāli piemontēta ierīce, piemēram, ZIP diskdzinis, USB zibatmiņa u. c., vai jebkurš attālais URL</li>
       <li xml:lang="nl">De doel van de reservekopie kan naar een lokaal aangekoppeld apparaat, zoals een ZIP-apparaat, USB-stick, etc. of een URL op afstand</li>
       <li xml:lang="nn">Lagring av reservekopiar til ei montert eining, for eksempel ein minnepinne eller ei nettverksmappe</li>
       <li xml:lang="pl">Miejscem docelowym kopii zapasowej może być np. lokalnie podpięte urządzenie, takie jak napęd ZIP, pendrive, itp. lub zdalny adres URL</li>
@@ -295,7 +295,7 @@
       <li xml:lang="ka">ავტომატური მარქაფების გაშვება გრაფიკული ინტერფეისის გამოყენების გარეშე</li>
       <li xml:lang="ko">그래픽 사용자 인터페이스 없이 자동으로 백업 실행</li>
       <li xml:lang="lt">Automatinis atsarginių kopijų darymas nenaudojant grafinės naudotojo sąsajos</li>
-      <li xml:lang="lv">Automātiska rezerves kopiju izveidošana bez grafiskās lietotāja saskarnes.</li>
+      <li xml:lang="lv">Automātiska dublēšana bez grafiskās lietotāja saskarnes</li>
       <li xml:lang="nl">Geautomatiseerde reservekopieën zonder een grafisch gebruikersinterface</li>
       <li xml:lang="nn">Automatiserte reservekopiar utan bruk av grafisk brukargrensesnitt</li>
       <li xml:lang="pl">Wykonywanie zautomatyzowanych kopii zapasowych bez używania graficznego interfejsu użytkownika</li>
