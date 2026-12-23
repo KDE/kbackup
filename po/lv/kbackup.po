@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kbackup package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kbackup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-03-25 00:48+0000\n"
-"PO-Revision-Date: 2024-06-03 22:24+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -41,8 +42,7 @@ msgstr "Mērķa mape „%1“ nav derīga"
 #: Archiver.cxx:447
 #, kde-format
 msgid "The target dir '%1' must be a local file system dir and no remote URL"
-msgstr ""
-"Mērķa mapei „%1“ jābūt lokālai datņu sistēmas mapei, bet ne attālinātai URL"
+msgstr "Mērķa mapei „%1“ jābūt lokālai datņu sistēmas mapei, nevis attālam URL"
 
 #: Archiver.cxx:460
 #, kde-format
@@ -84,25 +84,25 @@ msgstr "Mērķa mape nepastāv"
 #: Archiver.cxx:549
 #, kde-format
 msgid "...reducing number of kept archives to max. %1"
-msgstr "...samazina paturēto arhīvu skaitu līdz maks %1"
+msgstr "...samazina paturēto arhīvu skaitu līdz maks. %1"
 
 #: Archiver.cxx:607
 #, kde-format
 msgid "...deleting %1"
-msgstr "... dzēš „%1“"
+msgstr "...dzēš „%1“"
 
 #: Archiver.cxx:631
 #, kde-format
 msgid ""
 "fetching directory listing of target failed. Can not reduce kept archives."
 msgstr ""
-"mapes mērķa sarakstu ienešana neizdevās. Nevar samazināt uzkrāto arhīvu "
+"neizdevās iegūt mērķa mapes satura sarakstu. Nevar samazināt paturēto arhīvu "
 "skaitu."
 
 #: Archiver.cxx:654
 #, kde-format
 msgid "Could not write backup timestamps into profile %1: %2"
-msgstr "Neizdevās rakstīt rezerves datu laika zīmogus profilā %1: %2"
+msgstr "Neizdevās ierakstīt dublējuma laika zīmogus profilā %1: %2"
 
 #: Archiver.cxx:658
 #, kde-format
@@ -273,7 +273,7 @@ msgid ""
 "Could not read from file '%1'\n"
 "The operating system reports: %2"
 msgstr ""
-"Nevarēja nolasīt no datnes: „%1“\n"
+"Neizdevās nolasīt datni „%1“\n"
 "Operētājsistēma ziņo: %2"
 
 #: Archiver.cxx:1268
@@ -310,6 +310,8 @@ msgid ""
 "Could not write to temporary file. Use the TMPDIR env-var to change the "
 "temporary directory used"
 msgstr ""
+"Neizdevās ierakstīt pagaidu datnē. Lai mainītu izmantoto pagaidu mapi, "
+"lietojiet vides mainīgo TMPDIR"
 
 #: Archiver.cxx:1435
 #, kde-format
@@ -319,7 +321,7 @@ msgstr "...saspiež datni „%1“"
 #: Archiver.cxx:1480
 #, kde-format
 msgid "WARNING:"
-msgstr "UZMANĪBU:"
+msgstr "BRĪDINĀJUMS:"
 
 #. i18n: ectx: Menu (file)
 #: kbackupui.rc:4
@@ -347,7 +349,7 @@ msgstr "Vienkārša programma dublējumu veidošanai"
 #: main.cxx:49
 #, kde-format
 msgid "(c) 2006 - 2018 Martin Koller"
-msgstr "(c) 2006—2018 Martin Koller"
+msgstr "(c) 2006–2018 Martin Koller"
 
 #: main.cxx:53
 #, kde-format
@@ -390,8 +392,8 @@ msgstr ""
 msgid ""
 "In autobg mode be verbose and print every single filename during backup."
 msgstr ""
-"„autobg“ režīmā dublēšanas laikā būt informatīvam un drukāt katras datnes "
-"nosaukumu."
+"„autobg“ režīmā dublēšanas laikā izvadīt detalizētu informāciju un katras "
+"datnes nosaukumu."
 
 #: main.cxx:76
 #, kde-format
@@ -399,13 +401,13 @@ msgid ""
 "In auto/autobg mode force the backup to be a full backup instead of acting "
 "on the profile settings."
 msgstr ""
-"„auto/autobg“ režīmā piespiest dublējumam būt pilnam dublējumam, bet ne "
+"„auto/autobg“ režīmā piespiedu kārtā veikt pilnu dublēšanu, nevis rīkoties "
 "atbilstoši profila iestatījumiem."
 
 #: main.cxx:149 MainWindow.cxx:211
 #, kde-format
 msgid "Could not open profile '%1' for reading: %2"
-msgstr "Nevarēja atrast profilu „%1“, lai nolasītu: „%2“"
+msgstr "Neizdevās lasīšanai atvērt profilu „%1“: %2"
 
 #: MainWidget.cxx:68
 #, kde-format
@@ -423,7 +425,7 @@ msgstr "Pilna dublēšana"
 #: SettingsDialog.ui:136
 #, kde-format
 msgid "unlimited"
-msgstr "neierobežota"
+msgstr "bez ierobežojuma"
 
 #. i18n: ectx: property (text), widget (QPushButton, startButton)
 #: MainWidgetBase.ui:41 MainWindow.cxx:114
@@ -564,7 +566,7 @@ msgstr "Saglabāt profilu kā..."
 #: MainWindow.cxx:72
 #, kde-format
 msgid "Profile Settings..."
-msgstr "Profila iestatījumi"
+msgstr "Profila iestatījumi..."
 
 #: MainWindow.cxx:75
 #, kde-format
@@ -696,7 +698,7 @@ msgstr ""
 #: Selector.cxx:700
 #, kde-format
 msgid "Other Application..."
-msgstr "Citas programmas"
+msgstr "Cita lietotne..."
 
 #: Selector.cxx:702
 #, kde-format
@@ -784,13 +786,13 @@ msgstr "Cik daudz pilno dublējumu jāpatur mērķa mapē pirms vecāko dzēšan
 #: SettingsDialog.ui:77
 #, kde-format
 msgid "Full Backup Interval"
-msgstr "Pilnas rezerves kopijas intervāls"
+msgstr "Pilnā dublējuma intervāls"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, fullBackupInterval)
 #: SettingsDialog.ui:84
 #, kde-format
 msgid "How often shall a full backup, instead of an incremental one, be done"
-msgstr "Cik bieži jāveido pilna rezerves kopija (pretstatā inkrementālai)"
+msgstr "Cik bieži jāveido pilns dublējums (nevis inkrementāls)"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, fullBackupInterval)
 #: SettingsDialog.ui:87
@@ -846,8 +848,8 @@ msgid ""
 "used to filter complete directories,<br/>e.g. /home/*/.mozilla/*/Cache</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Definē sarakstu ar absolūtajiem ceļu šabloniem, kas ir "
-"izmantojami, lai filtrētu pilnus ceļus,<br/>piemēram, „/home/*/.mozilla/*/"
+"<html><head/><body><p>Definē sarakstu ar absolūtajiem ceļu šabloniem, ko "
+"izmanto, lai izfiltrētu veselas mapes,<br/>piemēram, „/home/*/.mozilla/*/"
 "Cache“</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, compressFiles)
