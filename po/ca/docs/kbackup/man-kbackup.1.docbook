@@ -43,7 +43,7 @@ $applicationname xx.yy for applications with independent release schedule (extra
 -->
 
 <productname
->Aplicacions del KDE</productname>
+>Aplicacions de KDE</productname>
 <!-- no productname in man pages for extragear applications -->
 </refentryinfo>
 
