@@ -173,7 +173,7 @@
 > seçeneğini kullanın. </para>
 
 <para
->&kbackup; bir profil içine şunları kaydeder: İçerilen dosyalar/klasörler, dışlanan dosyalar/klasörler, hedef klasör/&URL;, tanımlı arşiv öneki, tanımlı en büyük dilim boyutu &etc; </para>
+>&kbackup; bir profil içine şunları kaydeder: İçerilen dosyalar/klasörler, dışlanan dosyalar/klasörler, hedef klasör/&URL;, tanımlı arşiv ön eki, tanımlı en büyük dilim boyutu &etc; </para>
 
 <para
 >Aynı dosyalar kümesini kullanan yedeğinizin yürütülmesini daha kolay kılmak için ayarlarınızı bir &kbackup; dosyasına (bir <filename class="extension"
